@@ -1,5 +1,9 @@
 <?php
 require_once __DIR__ . "/../config.php";
+#-----Exercice 4.1 : Factorisation de l'interface-----#
+//Modifiez exo3_tableaux.php pour qu'il inclue ces trois fichiers autour du contenu de la page.
+include __DIR__ . "/../includes/entete_inc.php";
+include __DIR__ . "/../includes/menu_inc.php";
 ##------Partie 3 : Tableaux-------##
 #-------Exercice 3.1 : Création---------#
 $notes = [
@@ -129,5 +133,16 @@ afficher($notes);
 vous pouvez utiliser la fonction `sort()` pour trier les éléments par ordre croissant ou `rsort()` pour trier par ordre décroissant.
 Ces fonctions réorganisent les éléments du tableau en fonction de leur valeur.
 */
+#----Exercice 3.5 : Opérateurs de tableaux----#
+echo"<hr>";
+$a = ["x" => 1, "y" => 2];
+$b = ["y" => 2, "x" => 1];
+var_dump($a + $b);echo "<br>";
+//L'opérateur + fusionne les tableaux en conservant les clés uniques du premier tableau. Comme les deux tableaux ont les mêmes clés, le résultat est le même que $a.
+var_dump($a == $b);echo "<br>";
+//L'opérateur == compare les valeurs des tableaux, indépendamment de l'ordre des clés. Comme les deux tableaux ont les mêmes paires clé-valeur, $a == $b renvoie true.
+var_dump($a === $b);echo "<br>";
+//L'opérateur === compare à la fois les valeurs et l'ordre des clés. Comme l'ordre des clés est différent dans $a et $b, $a === $b renvoie false.
+include __DIR__ . "/../includes/pied_inc.php";
 
 ?>

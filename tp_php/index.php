@@ -7,7 +7,7 @@
 </head>
 <body>
     <h2>La liste des exercice</h2>
-   <ol>
+<ol>
     <li><a href="config.php">CONFIG.PHP</a></li>
     <h3>INCLUDES</h3>
     <li><a href="includes/entete_inc.php">ENTETE_INC.PHP</a></li>
