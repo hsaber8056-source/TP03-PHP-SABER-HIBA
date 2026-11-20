@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire en GET</title>
+</head>
+<body>
+    <!---Exercice 4.2 : Formulaire en GET-->
+    <!--<p>Créez info.html avec un formulaire contenant deux champs texte nom et prenom, et un menu d'options sexe (M ou F). Il envoie ses données à info.php par la méthode GET.-->
+    <form action="info.php" method="GET">
+        <label for="nom">Nom:</label>
+        <input type="text" id="nom" name="nom"><br><br>
+        <label for="prenom">Prénom:</label>
+        <input type="text" id="prenom" name="prenom"><br><br>
+        <label for="sexe">Sexe:</label>
+        <select id="sexe" name="sexe">
+            <option value="">--Sélectionnez--</option>
+            <option value="M">M</option>
+            <option value="F">F</option>
+        </select><br><br>
+        <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>

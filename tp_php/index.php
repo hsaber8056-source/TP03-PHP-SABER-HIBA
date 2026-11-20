@@ -18,6 +18,7 @@
     <h3>DATA</h3>
 
     <li><a href="data/deconnexion.php">DECONNEXION.PHP</a></li>
+    <li><a href="data/notes.csv">NOTES.CSV</a></li>
 
     <li><a href="data/ex01_bases.php">EX01_BASES.PHP</a></li>
 
