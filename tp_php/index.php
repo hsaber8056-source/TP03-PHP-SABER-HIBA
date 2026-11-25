@@ -36,7 +36,7 @@
 
     <li><a href="data/login.php">LOGIN.PHP</a></li>
 
-    <li><a href="data/profi.php">PROFI.PHP</a></li>
+    <li><a href="data/profil.php">PROFIL.PHP</a></li>
 
     <li><a href="data/saisie.html">SAISIE.HTML</a></li>
 

@@ -1,0 +1,34 @@
+[
+    {
+        "nom": "saber",
+        "notes": {
+            "info": "15",
+            "math": "18"
+        },
+        "moyenne": 16.5
+    },
+    {
+        "nom": "hiba",
+        "notes": {
+            "info": "3",
+            "math": "18"
+        },
+        "moyenne": 10.5
+    },
+    {
+        "nom": "hiba",
+        "notes": {
+            "info": "18",
+            "math": "19"
+        },
+        "moyenne": 18.5
+    },
+    {
+        "nom": "hiba",
+        "notes": {
+            "info": "20",
+            "math": "19"
+        },
+        "moyenne": 19.5
+    }
+]
