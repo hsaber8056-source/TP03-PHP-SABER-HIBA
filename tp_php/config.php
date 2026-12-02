@@ -6,8 +6,8 @@ define("NOTE_MIN",0);
 define("NOTE_MAX",20);
 define("SEUIL",10);
 /* Question 1 :
- Si on affiche une constante non définie, PHP produit généralement
- un avertissement ou une erreur selon le contexte et la version.
+Si on affiche une constante non définie, PHP produit généralement
+un avertissement ou une erreur selon le contexte et la version.
 Il ne faut donc pas utiliser une constante avant de vérifier son existence.*/
 
 /* Question 2 :
